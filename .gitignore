@@ -1,0 +1,5 @@
+# Source pitch deck contains unconfirmed pricing, lineup and financials: never publish
+*.pdf
+.DS_Store
+.claude/
+DESIGN.md
