@@ -1,43 +1,36 @@
-# FAR OUT 2027 · Prototype 2 · Image Asset Guide
+# FAR OUT 2027 · Image Asset Guide (Prototype 3)
 
-Every image on the site is a numbered placeholder box showing its **ID** and **section**. Swap a box for a real image by replacing the `<figure class="ph">…</figure>` with an `<img>` (or `<figure><img></figure>`) of the same aspect ratio. IDs are unique per photograph: where the same photo appears twice (stay card **and** its detail drawer), it keeps one ID.
+The site uses the pitch deck's photography wherever a suitable photo exists. Anything still missing is a **numbered placeholder box** showing its ID and section. Swap a box by replacing its `<figure class="ph">…</figure>` with an `<img>` at the same aspect ratio.
 
 ## Global art direction
 
-- **Palette to shoot towards:** night navy, coral/ember, cream, sun yellow, plus river greens. Warm whites, never blue-cold.
-- **Light:** golden hour, blue hour and firelight first. Midday only for water, aerials and activities.
-- **People:** real, candid, mid-moment, never posed at camera. Diverse groups, mostly 22–40, dressed for hills and rivers rather than festival fashion.
-- **Avoid:** stock-photo looks, sponsor logos, identifiable artists (the line-up is unconfirmed), crowds that look huge (FAR OUT is intimate), heavy filters.
-- **Delivery:** JPEG or WebP, sRGB, long edge 2400 px for full-bleed images and 1600 px for the rest. Keep important subjects inside the central 80% so mobile crops work.
+- **Palette:** night navy, coral/ember, cream, sun yellow, river greens. Warm whites, never blue-cold.
+- **Light:** golden hour, blue hour and firelight first.
+- **People:** candid and mid-moment. No identifiable artists, since the line-up is unconfirmed. Crowds should feel intimate, not huge.
+- **Delivery:** JPEG or WebP, sRGB. Long edge 2400 px for full-bleed images, 1600 px for the rest.
 
-## Manifest
+## 1 · Placeholders still to fill
 
-| ID | Page · Section | Ratio & placement | Image subject (what to shoot / make) | Mood & lighting |
+| ID | Page · Section | Ratio & placement | Subject | Mood & lighting |
 |---|---|---|---|---|
-| **IMG-01** | Home · Hero – Background | 16:9, full-bleed cover behind the wordmark (crops to tall on mobile) | Wide establishing shot of the festival site at Simala Retreat: the Rangeet river in the foreground, hills behind, a glow of stage or fairy lights at the site. Subject centred so it survives a portrait crop. Leave the centre calm, since text sits on top. | Blue hour, just after sunset. Deep navy sky with a last coral band on the ridge, warm tungsten points of light. Anticipation, a hush before the music. |
-| **IMG-02** | Home · Stages – The Amphitheatre | 4:5 portrait, card top | Live band mid-performance in the open-air amphitheatre, shot from the crowd at shoulder height, with silhouettes of the audience in the foreground. No identifiable faces of artists. | Late-afternoon golden light raking across the stage, warm and amber. Joyful, communal, acoustic warmth. |
-| **IMG-03** | Home · Stages – The Qila Dub Stage | 4:5 portrait, card top | The Qila sound system speaker stack, with dancers moving in front of it, slight motion blur on bodies, the stack sharp. | Night, deep navy shadows, a single coral or red light wash with haze. Bass you can feel, hypnotic, collective. |
-| **IMG-04** | Home · Stages – The Bamboo Shed | 4:5 portrait, card top | Inside the Bamboo Shed Listening Room: a turntable and record crate in the foreground, the woven bamboo structure behind, a few people seated on cushions. | Low, warm lamp light, 2700K, intimate pools of light. Quiet, analogue, late night. |
-| **IMG-05** | Home · Stages – The Riverside | 4:5 portrait, card top | People gathered on the riverbank around a small DJ setup, the river and hills behind, shot from low on the rocks. | Sunset into dusk, sun just below the ridge, orange to violet gradient sky. Unhurried, glowing, the day exhaling. |
-| **IMG-06** | Home · About – Panoramic band | 21:9 full-bleed strip | Panorama of the Rangeet valley: river bend, boulders, forested hills, ideally with a distant snow peak. No people, or one tiny figure for scale. | Soft morning light with mist lifting off the water, cool greens warmed by early sun. Space, calm, "away from the usual". |
-| **IMG-07** | Home · Days – 01 Doors open | 3:2, card top | Arrival moment: someone setting down a backpack, a welcome tea being handed over, festival wristband on the wrist. Hands and details over faces. | Early-afternoon daylight, bright but soft in shade. Welcoming, fresh start. |
-| **IMG-08** | Home · Days – 02 Out exploring | 3:2, card top | Flow arts workshop: poi or juggling on the lawn, a small group laughing, props mid-air. | Late-morning sun, crisp shadows, saturated greens. Playful, energetic, curious. |
-| **IMG-09** | Home · Days – 03 Rocks & riverside | 3:2, card top | A climber on a granite slab at Rock Garden, shot from above or the side, with a helmet and chalky hands. | Bright mid-morning, clear sky, warm stone tones. Adventurous, adrenaline, outdoors. |
-| **IMG-10** | Home · Days – 04 Slow goodbyes | 3:2, card top | Final morning: a few people sharing tea at a long table, records playing, bags packed at their feet. | Soft hazy morning light, pale gold. Tender, nostalgic, content. |
-| **IMG-11** | Home · Plan your trip – Feature | 4:3, beside text on river-teal block | A road-trip shot: a taxi or jeep on a winding hill road above the valley, or a view through a car window of terraced hills. | Late afternoon, warm side light, teal hills. The journey as part of the adventure. |
-| **IMG-12** | Both pages · Menu overlay – Background | 16:9 full-bleed, shown at 35% opacity behind menu text | Dense crowd-at-night texture: raised hands and silhouettes against stage light. It must read as texture, not a subject. | Dark, high contrast, coral and amber backlight. Electric, but recedes behind type. |
-| **IMG-13** | Travel · Hero landscape | 16:9, framed card under the intro | The approach to the venue: the river valley seen from the road above Jorethang, the retreat visible near the water. | Clear late morning, blue sky, lush green and river turquoise. Inviting, "you're nearly there". |
-| **IMG-14** | Travel · Getting there – Route map graphic | 4:3, graphic (not a photo) | Illustrated route map: Bagdogra (IXB) and NJP/Siliguri → Jorethang → Simala Retreat, with Darjeeling and Pelling marked. Brand colours, Archivo labels, simple river line. | Flat, poster-like, on navy or cream. Clear and friendly, not a technical map. |
-| **IMG-15** | Travel · Main Simla House (cover) | 4:3 on card, 3:2 in drawer (keep subject central) | Hero exterior of the house from the lawn or river side: building, gardens and a hint of the river in one frame. | Golden hour, warm window glow starting. Premium but relaxed, inviting. |
-| **IMG-16** | Travel · Main Simla House · Room | 4:3 on card, 3:2 in drawer | A made-up room: bed with crisp linen, window or balcony toward the river or greenery, a festival tote or wristband on the bed as a story detail. | Soft natural daylight, warm whites. Restful, clean, "your base". |
-| **IMG-17** | Travel · Main Simla House · Pool | 4:3 on card, 3:2 in drawer | Pool from above or poolside, people lounging or talking, market stalls or umbrellas at the edge. | Bright afternoon sun, turquoise water, yellow umbrellas echoing brand sun yellow. Social, sunny, easy. |
-| **IMG-18** | Travel · Main Simla House · Dining | 3:2 in drawer | Communal dining: long table outdoors, shared plates of local food, hands reaching, laughter. | Evening, string lights and candle-warm tones. Abundant, convivial. |
-| **IMG-19** | Travel · Main Simla House · Riverside lawn | 3:2 in drawer | Morning yoga or Qigong on the lawn by the river, three to six people, river behind. | Early morning, low sun, mist, pale gold. Calm, grounding. |
-| **IMG-20** | Travel · The Crashpad (cover) | 4:3 on card, 3:2 in drawer (keep subject central) | The campsite: a row of pitched tents lit from inside, a fire glowing, hills behind. | Blue hour into night, tents glowing amber against navy sky. Cosy, adventurous, "home for the weekend". |
-| **IMG-21** | Travel · The Crashpad · Fire circle | 4:3 on card, 3:2 in drawer | People around the shared fire with blankets and mugs, faces lit by flames, someone with a guitar. | Night, firelight only, deep shadows, ember orange. Warm, communal, storytelling. |
-| **IMG-22** | Travel · The Crashpad · Inside a tent | 4:3 on card, 3:2 in drawer | Interior of a made-up tent: mat, bedding, lantern, open flap framing the view outside. | Lantern light inside, cool dawn outside. Snug, simple, well-prepared. |
-| **IMG-23** | Travel · The Crashpad · Morning chai | 3:2 in drawer | Chai being poured from a big kettle into cups, steam rising, campers in jackets gathered. | Sunrise, backlit steam, cold air and warm light. Fresh, friendly, slow start. |
-| **IMG-24** | Travel · The Crashpad · Rock Garden | 3:2 in drawer | The Rock Garden nearby: boulders, a slackline between trees or a climber, campers walking a trail. | Bright morning, crisp shadows, granite and green. Active, outdoorsy. |
-| **IMG-25** | Travel · Good to know – Make a trip of it | 16:9, inside an info card | Kanchenjunga from Pelling, or Darjeeling tea gardens with mountains behind. | Clear dawn, alpenglow pink on snow peaks. Awe, "stay a little longer". |
+| **IMG-01** | Home · Hero – Illustration | Full-bleed cover. Supply a 16:9 master (2880×1620 or larger); it crops to portrait on phones. | The commissioned festival illustration. The type wordmark, date and countdown sit over the **left third and bottom quarter**, so keep focal art in the right two-thirds and upper area. If the artwork includes its own FAR OUT lettering, add `hero--lettered` to `<section class="hero">` and the type wordmark hides (screen readers still get it). | Night navy ground with coral, sun yellow and cream accents. River, hills and sound-system or tent motifs; a dusk-to-night feel. |
+| **IMG-02** | Travel · Getting there – Route map | 4:5 portrait, beside the route list (sticky on desktop) | An illustrated, not technical, map: Bagdogra (IXB) and NJP/Siliguri → Jorethang → Simala Retreat, with Darjeeling and Pelling marked. River line, simple hills, Archivo labels. Ideally drawn by the same artist as IMG-01. | Flat, poster-like on cream, in brand colours. Friendly and clear. |
+| **IMG-03** | Travel · The Crashpad drawer – Inside a tent | 3:2, drawer gallery slide 3 | Interior of a made-up Crashpad tent: mat, bedding, lantern, with the open flap framing hills outside. | Lantern-warm inside, cool dawn blue outside. Snug and well-prepared. |
+| **IMG-04** | Travel · Good to know – Make a trip of it | 16:9, inside an info card | Kanchenjunga from Pelling, or Darjeeling tea gardens with the range behind. | Clear dawn, alpenglow pink on the snow. Awe; "stay a little longer". |
 
-**Total: 25 unique images** (24 photographs and 1 illustrated map). The top-priority shoot list for a minimum launch is IMG-01, 02–05, 15 and 20.
+## 2 · Deck photos currently in use (temporary)
+
+These photos were cropped from *Far Out 2027 Deck iPad.pdf* and are soft. Replace each with the original high-res file under the same filename in `assets/img/`.
+
+| File | Used on |
+|---|---|
+| `crowd-night.jpg` | Home: gathering split; stages background (Qila) |
+| `river-fisher.jpg` | Home: manifesto; Travel: hero |
+| `drums.jpg`, `bamboo-stage.jpg`, `river-sunset.jpg` | Home: stages backgrounds, beyond-the-stages card, gallery |
+| `pool-aerial.jpg`, `riverside-yoga.jpg` | Home: beyond-the-stages cards; Travel: Main Simla House |
+| `trail.jpg`, `beach-yoga.jpg` | Home: life before sundown; Travel: The Crashpad (trail) |
+| `fire.jpg`, `vinyl.jpg` | Home: fire & vinyl |
+| `climber.jpg` | Home: rock garden; Travel: The Crashpad |
+| `campfire.jpg`, `sunset-silhouette.jpg`, `poolside-dining.jpg`, `rangeet-river.jpg` | Home: gallery and venue; Travel: stays |
+| `tents-himalaya.jpg` | Travel: The Crashpad cover. **Not the actual campsite**: replace with a real Crashpad photo when one exists. |
+| `room.jpg`, `buffet.jpg` | Travel: Main Simla House drawer |

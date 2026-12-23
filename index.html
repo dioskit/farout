@@ -8,232 +8,449 @@
   <meta name="theme-color" content="#14121E">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,500..900&family=Inter:wght@400..800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="css/base.css">
-  <link rel="stylesheet" href="css/layout.css">
-  <link rel="stylesheet" href="css/components.css">
-  <script>document.documentElement.classList.add('js')</script>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,500..900&family=Inter:wght@400..800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/site.css">
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
+  <div class="grain" aria-hidden="true"></div>
 
-  <!-- ============ TOP BAR ============ -->
-  <header class="bar">
-    <a class="bar__logo" href="index.html" aria-label="FAR OUT 2027 home"><b>FAR</b> OUT <span class="star" aria-hidden="true">✺</span></a>
-    <div class="bar__right">
-      <button class="bar__menu" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="menu" data-menu-open><span></span><span></span><span></span></button>
-      <a class="btn btn--coral bar__cta" href="#join">Join <span class="long">the&nbsp;waitlist</span></a>
-    </div>
+  <!-- ============ NAV ============ -->
+  <header class="nav" id="nav">
+    <a href="#top" class="nav__logo" aria-label="FAR OUT 2027, back to top">
+      <span class="c-coral">FAR</span> <span>OUT</span> <span class="star" aria-hidden="true">✺</span>
+    </a>
+    <nav class="nav__links" aria-label="Primary">
+      <a href="#idea">The Idea</a>
+      <a href="#stages">Stages</a>
+      <a href="#days">The Days</a>
+      <a href="#venue">The Place</a>
+      <a href="travel.html">Travel &amp; Stays</a>
+    </nav>
+    <a href="#waitlist" class="btn btn--sun btn--sm nav__cta">Join the waitlist</a>
+    <button class="nav__burger" aria-label="Open menu" aria-expanded="false" aria-controls="menu"><span></span><span></span></button>
   </header>
 
-  <!-- ============ OVERLAY MENU ============ -->
-  <dialog class="menu" id="menu" aria-label="Site menu">
-    <div class="menu__bg" aria-hidden="true">
-      <figure class="ph ph--dark"><span class="ph__id">IMG-12</span><span class="ph__sec">Menu overlay – Background</span><span class="ph__ar">16:9 · full-bleed, shown at 35%</span></figure>
-    </div>
-    <div class="menu__inner">
-      <button class="menu__close" type="button" aria-label="Close menu" data-menu-close>
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round"><path d="M5 5l14 14M19 5L5 19"/></svg>
-      </button>
-      <ul class="menu__list">
-        <li><a href="index.html#stages">Stages</a></li>
-        <li><a href="index.html#days">The Days</a></li>
-        <li>
-          <details>
-            <summary>Travel &amp; Stays</summary>
-            <ul class="menu__sub">
-              <li><a href="travel.html#getting-there">Getting there</a></li>
-              <li><a href="travel.html#stay-simla-house">Main Simla House</a></li>
-              <li><a href="travel.html#stay-crashpad">The Crashpad</a></li>
-              <li><a href="travel.html#good-to-know">Good to know</a></li>
-            </ul>
-          </details>
-        </li>
-        <li><a href="index.html#about">About</a></li>
-        <li><a href="index.html#join">Join the waitlist</a></li>
-      </ul>
-      <div class="menu__foot"><span>26 Feb – 1 Mar 2027</span><span>Simala Retreat · Baiguney · West Sikkim</span></div>
-    </div>
-  </dialog>
+  <div class="menu" id="menu" hidden>
+    <nav aria-label="Mobile">
+      <a href="#idea"><small>01</small>The Idea</a>
+      <a href="#stages"><small>02</small>Stages</a>
+      <a href="#days"><small>03</small>The Days</a>
+      <a href="#venue"><small>04</small>The Place</a>
+      <a href="travel.html"><small>05</small>Travel &amp; Stays</a>
+      <a href="#waitlist" class="c-sun"><small>✺</small>Join the waitlist</a>
+    </nav>
+    <p class="menu__foot">26 Feb – 1 Mar 2027 · Simala Retreat · West Sikkim</p>
+  </div>
 
   <main id="main">
-    <!-- ============ HERO ============ -->
-    <section class="hero" aria-labelledby="hero-h">
-      <figure class="ph ph--dark ph--fill" role="img" aria-label="Image placeholder IMG-01, hero background">
-        <span class="ph__id">IMG-01</span><span class="ph__sec">Hero – Background</span><span class="ph__ar">16:9 · full-bleed cover</span>
-      </figure>
-      <div class="hero__inner">
-        <h1 class="display display--xl hero__mark" id="hero-h">
-          <span class="far">Far</span><span class="out">Out</span><span class="yr">2027</span>
+    <!-- ============ 01 HERO ============ -->
+    <section class="hero" id="top">
+      <!-- HERO ILLUSTRATION SLOT (IMG-01)
+           Replace the <figure class="ph"> with:
+             <img src="assets/img/hero-illustration.jpg" alt="..." fetchpriority="high">
+           If the illustration already contains the FAR OUT lettering, add the class
+           "hero--lettered" to the <section class="hero"> to hide the type wordmark. -->
+      <div class="hero__media" data-parallax>
+        <figure class="ph ph--dark ph--fill ph--hero" role="img" aria-label="Image placeholder IMG-01, hero illustration">
+          <span class="ph__id">IMG-01</span><span class="ph__sec">Hero – Illustration</span><span class="ph__ar">16:9 master · keep focal art in the right two-thirds</span>
+        </figure>
+      </div>
+      <div class="hero__shade" aria-hidden="true"></div>
+
+      <div class="hero__inner wrap">
+        <h1 class="hero__mark" aria-label="Far Out 2027">
+          <span class="line"><span class="c-coral">FAR</span></span>
+          <span class="line"><span>OUT</span></span>
         </h1>
-        <p class="condensed hero__date">26 Feb – 1 March 2027</p>
-        <p class="condensed hero__venue">Simala Retreat · West Sikkim</p>
-        <div class="btns">
-          <a class="btn" href="#join">Join the waitlist</a>
-          <a class="btn btn--cream" href="travel.html">Plan your trip</a>
+        <div class="hero__meta">
+          <p class="hero__year c-sun">2027</p>
+          <p class="hero__tag">Music, Nature,<br>Community</p>
+        </div>
+        <div class="hero__info">
+          <p class="hero__date c-sun">26 February – 1 March 2027</p>
+          <p class="hero__place">Simala Retreat · Baiguney · West Sikkim</p>
+        </div>
+        <div class="hero__cta">
+          <a href="#waitlist" class="btn btn--sun">Join the waitlist <span aria-hidden="true">→</span></a>
+          <div class="countdown" aria-label="Time until doors open">
+            <div><b data-cd="d">--</b><span>days</span></div>
+            <div><b data-cd="h">--</b><span>hrs</span></div>
+            <div><b data-cd="m">--</b><span>min</span></div>
+            <div><b data-cd="s">--</b><span>sec</span></div>
+          </div>
         </div>
       </div>
+      <a href="#gathering" class="hero__scroll" aria-label="Scroll to learn more"><span></span></a>
     </section>
 
-    <div class="marquee" aria-hidden="true">
+    <div class="marquee marquee--coral" aria-hidden="true">
       <div class="marquee__track">
-        <span>MUSIC ✺ NATURE ✺ COMMUNITY ✺ MUSIC ✺ NATURE ✺ COMMUNITY ✺</span>
-        <span>MUSIC ✺ NATURE ✺ COMMUNITY ✺ MUSIC ✺ NATURE ✺ COMMUNITY ✺</span>
+        <span>MUSIC ✺ NATURE ✺ COMMUNITY ✺ MUSIC ✺ NATURE ✺ COMMUNITY ✺&nbsp;</span>
+        <span>MUSIC ✺ NATURE ✺ COMMUNITY ✺ MUSIC ✺ NATURE ✺ COMMUNITY ✺&nbsp;</span>
       </div>
     </div>
 
-    <!-- ============ STAGES (expandable card carousel) ============ -->
-    <section class="block block--ink" id="stages" aria-labelledby="stages-h">
-      <div class="carousel" data-carousel data-label="Stage">
-        <div class="wrap block__head split">
-          <div>
-            <p class="kicker">One site, four stages</p>
-            <h2 class="display" id="stages-h">This year's<br>stages</h2>
-          </div>
-          <div class="carousel__nav">
-            <button class="iconbtn" type="button" data-prev aria-label="Previous stage"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M15 5l-7 7 7 7"/></svg></button>
-            <button class="iconbtn" type="button" data-next aria-label="Next stage"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M9 5l7 7-7 7"/></svg></button>
-          </div>
-        </div>
-        <div class="carousel__track" data-track tabindex="0" aria-label="Stages, scroll sideways">
-          <article class="stage">
-            <figure class="ph" style="--ar:4/5"><span class="ph__id">IMG-02</span><span class="ph__sec">Stages – The Amphitheatre</span><span class="ph__ar">4:5</span></figure>
-            <button class="stage__toggle" type="button" aria-expanded="false" aria-controls="st1"><span class="stage__name">The Amphitheatre</span><span class="stage__plus" aria-hidden="true">+</span></button>
-            <div class="stage__more" id="st1"><div><span class="stage__tag">Live music</span><p>Local musicians, folk influences and contemporary acts, in an open-air bowl as the afternoon turns gold.</p></div></div>
-          </article>
-          <article class="stage">
-            <figure class="ph" style="--ar:4/5"><span class="ph__id">IMG-03</span><span class="ph__sec">Stages – The Qila Dub Stage</span><span class="ph__ar">4:5</span></figure>
-            <button class="stage__toggle" type="button" aria-expanded="false" aria-controls="st2"><span class="stage__name">The Qila Dub Stage</span><span class="stage__plus" aria-hidden="true">+</span></button>
-            <div class="stage__more" id="st2"><div><span class="stage__tag">Dub · Reggae · Electronic</span><p>Electronic and dub on the Qila sound system. Selectors, collective listening and dancing late into the night.</p></div></div>
-          </article>
-          <article class="stage">
-            <figure class="ph" style="--ar:4/5"><span class="ph__id">IMG-04</span><span class="ph__sec">Stages – The Bamboo Shed</span><span class="ph__ar">4:5</span></figure>
-            <button class="stage__toggle" type="button" aria-expanded="false" aria-controls="st3"><span class="stage__name">The Bamboo Shed</span><span class="stage__plus" aria-hidden="true">+</span></button>
-            <div class="stage__more" id="st3"><div><span class="stage__tag">The Listening Room</span><p>Vinyl sessions, listening sets and quiet late-night music, running gently alongside the daytime programme.</p></div></div>
-          </article>
-          <article class="stage">
-            <figure class="ph" style="--ar:4/5"><span class="ph__id">IMG-05</span><span class="ph__sec">Stages – The Riverside</span><span class="ph__ar">4:5</span></figure>
-            <button class="stage__toggle" type="button" aria-expanded="false" aria-controls="st4"><span class="stage__name">The Riverside</span><span class="stage__plus" aria-hidden="true">+</span></button>
-            <div class="stage__more" id="st4"><div><span class="stage__tag">Sundowners</span><p>Deeper sounds on the banks of the Rangeet as the sun goes down and the day slows.</p></div></div>
-          </article>
-          <article class="stage" style="background:var(--sun)">
-            <div style="padding:28px 22px;display:flex;flex-direction:column;gap:14px;height:100%">
-              <p class="kicker" style="color:var(--ink);margin:0">The line-up</p>
-              <p class="display display--sm" style="margin:0">Announcing in phases</p>
-              <p style="margin:0">Artists are being confirmed now. Waitlist members hear first.</p>
-              <a class="btn btn--ink" href="#join" style="margin-top:auto;align-self:flex-start">Get the news</a>
-            </div>
-          </article>
-        </div>
+    <!-- ============ 02 GATHERING ============ -->
+    <section class="split split--cream" id="gathering">
+      <div class="split__text">
+        <p class="eyebrow">FAR OUT 2027</p>
+        <h2 class="display reveal">We are a<br>four-day<br>gathering.</h2>
+        <p class="lead reveal">Music, culture, movement and community in the landscape of West Sikkim.</p>
+        <p class="reveal">Set around the river and natural spaces of Simala Retreat, FAR OUT is an intimate destination gathering, not a conventional commercial festival.</p>
+        <dl class="figures reveal">
+          <div><dt data-count="4">4</dt><dd>Days</dd></div>
+          <div><dt data-count="4">4</dt><dd>Stages</dd></div>
+          <div><dt data-count="6">6</dt><dd>Riverside acres</dd></div>
+        </dl>
       </div>
-    </section>
-
-    <!-- ============ ABOUT (big statement on flat colour) ============ -->
-    <div class="wave-wrap on-ink" aria-hidden="true"><svg class="wave wave--sun" viewBox="0 0 1440 90" preserveAspectRatio="none"><path fill="currentColor" d="M0 90V45C160 5 320 5 480 40s320 40 480 5 320-40 480 0v45z"/></svg></div>
-    <section class="block block--sun center" id="about" aria-labelledby="about-h">
-      <div class="wrap">
-        <p class="kicker">Not just a music festival</p>
-        <h2 class="display" id="about-h">Away from<br>the usual</h2>
-        <p class="statement reveal">FAR OUT is a four-day gathering of music, culture, movement and community on the banks of the Rangeet in West Sikkim.</p>
-        <p class="statement reveal">Discover new music, spend your days outdoors, share food, meet people and experience a different side of Sikkim.</p>
-        <div class="btns reveal"><a class="btn btn--ink" href="#days">Learn more</a></div>
-      </div>
-    </section>
-
-    <!-- ============ FULL-BLEED BAND ============ -->
-    <div class="band">
-      <figure class="ph" style="--ar:21/9" role="img" aria-label="Image placeholder IMG-06, panoramic band">
-        <span class="ph__id">IMG-06</span><span class="ph__sec">About – Panoramic band</span><span class="ph__ar">21:9 · full-bleed</span>
+      <figure class="split__media">
+        <img src="assets/img/crowd-night.jpg" alt="A crowd dancing barefoot on rugs in front of a sound system at night" loading="lazy">
       </figure>
-    </div>
+    </section>
 
-    <!-- ============ THE DAYS ============ -->
-    <section class="block block--cream" id="days" aria-labelledby="days-h">
+    <!-- ============ 03 MANIFESTO ============ -->
+    <section class="manifesto" id="idea">
       <div class="wrap">
-        <div class="block__head">
-          <p class="kicker">Four days, four moods</p>
-          <h2 class="display" id="days-h">The days</h2>
+        <p class="eyebrow eyebrow--ink">01 — The Idea</p>
+        <h2 class="display display--xl reveal">Away from<br>the usual.</h2>
+        <p class="scrub" data-scrub>Four days away from the usual. A meeting of sounds, people, ideas and landscapes. Discovering new music, spending time outdoors, sharing food, meeting people and experiencing a different side of Sikkim.</p>
+        <div class="manifesto__grid">
+          <figure class="manifesto__img reveal">
+            <img src="assets/img/river-fisher.jpg" alt="A man fishing from a boulder in a clear green river pool" loading="lazy">
+          </figure>
+          <div class="manifesto__pillars">
+            <p class="eyebrow eyebrow--ink">02 — The bigger picture</p>
+            <p class="lead">An independent music and culture gathering in Sikkim that brings together:</p>
+            <ol class="numlist numlist--ink">
+              <li class="reveal">Independent musicians and selectors</li>
+              <li class="reveal">Regional sounds and local culture</li>
+              <li class="reveal">Outdoor adventure and nature</li>
+              <li class="reveal">Food, wellness and community</li>
+              <li class="reveal">Artists, travellers and creative communities</li>
+            </ol>
+            <p class="manifesto__kicker reveal">Not just a music festival.<br>A place to come together.</p>
+          </div>
         </div>
-        <div class="days">
-          <article class="day reveal">
-            <figure class="ph" style="--ar:3/2"><span class="ph__id">IMG-07</span><span class="ph__sec">Days – 01 Doors open</span><span class="ph__ar">3:2</span></figure>
-            <div class="day__body"><p class="day__date">Fri 26 Feb</p><h3>Doors open</h3><p>Arrivals and welcome tea, first live sets at the Amphitheatre, late listening in the Bamboo Shed.</p></div>
-          </article>
-          <article class="day reveal">
-            <figure class="ph" style="--ar:3/2"><span class="ph__id">IMG-08</span><span class="ph__sec">Days – 02 Out exploring</span><span class="ph__ar">3:2</span></figure>
-            <div class="day__body"><p class="day__date">Sat 27 Feb</p><h3>Out exploring</h3><p>Morning movement, flow arts workshops, a riverside sundowner with fire, then dub on the Qila.</p></div>
-          </article>
-          <article class="day reveal">
-            <figure class="ph" style="--ar:3/2"><span class="ph__id">IMG-09</span><span class="ph__sec">Days – 03 Rocks &amp; riverside</span><span class="ph__ar">3:2</span></figure>
-            <div class="day__body"><p class="day__date">Sun 28 Feb</p><h3>Rocks &amp; riverside</h3><p>Climbing at Rock Garden or Qigong at home, a poolside lunch, and the closing night.</p></div>
-          </article>
-          <article class="day reveal">
-            <figure class="ph" style="--ar:3/2"><span class="ph__id">IMG-10</span><span class="ph__sec">Days – 04 Slow goodbyes</span><span class="ph__ar">3:2</span></figure>
-            <div class="day__body"><p class="day__date">Mon 1 Mar</p><h3>Slow goodbyes</h3><p>Tea, records and the market, a farewell gathering, then the long way home.</p></div>
-          </article>
-        </div>
-        <p class="small" style="margin-top:28px">Programme is indicative and will be confirmed with the line-up.</p>
       </div>
     </section>
 
-    <!-- ============ PLAN YOUR TRIP ============ -->
-    <div class="wave-wrap on-cream" aria-hidden="true"><svg class="wave wave--river" viewBox="0 0 1440 90" preserveAspectRatio="none"><path fill="currentColor" d="M0 90V30c200 50 400 60 720 20S1240 10 1440 45v45z"/></svg></div>
-    <section class="block block--river" id="trip" aria-labelledby="trip-h">
-      <div class="wrap trip">
-        <div>
-          <p class="kicker">Coming to West Sikkim for Far Out?</p>
-          <h2 class="display" id="trip-h">Plan your trip</h2>
-          <p class="lead">Getting there, where to sleep and what to pack: everything for four days on the river.</p>
-          <div class="btns">
-            <a class="btn" href="travel.html">Travel &amp; Stays</a>
-            <a class="btn btn--cream" href="travel.html#stay-simla-house">Main Simla House</a>
-            <a class="btn btn--cream" href="travel.html#stay-crashpad">The Crashpad</a>
-          </div>
+    <!-- ============ 04 STAGES ============ -->
+    <section class="stages" id="stages">
+      <div class="stages__bg" aria-hidden="true">
+        <img class="is-on" src="assets/img/drums.jpg" alt="" data-stage-img="0">
+        <img src="assets/img/crowd-night.jpg" alt="" data-stage-img="1">
+        <img src="assets/img/bamboo-stage.jpg" alt="" data-stage-img="2">
+        <img src="assets/img/river-sunset.jpg" alt="" data-stage-img="3">
+      </div>
+      <div class="wrap stages__inner">
+        <div class="stages__head">
+          <p class="eyebrow">03 — The festival spaces</p>
+          <h2 class="display reveal">One site,<br>four stages.</h2>
         </div>
-        <figure class="ph ph--dark reveal" style="--ar:4/3"><span class="ph__id">IMG-11</span><span class="ph__sec">Plan your trip – Feature</span><span class="ph__ar">4:3</span></figure>
+        <span class="stages__num" aria-hidden="true" data-stage-num>1</span>
+        <ul class="stagelist" role="list">
+          <li><button class="stage is-on" data-stage="0" style="--accent:var(--coral)">
+            <span class="stage__name">The Amphitheatre</span>
+            <span class="stage__desc">Live music: local musicians, folk influences and contemporary acts.</span>
+          </button></li>
+          <li><button class="stage" data-stage="1" style="--accent:var(--cream)">
+            <span class="stage__name">The Qila Dub Stage</span>
+            <span class="stage__desc">Electronic and dub on the Qila Sound system. Reggae, selectors, collective listening and dancing.</span>
+          </button></li>
+          <li><button class="stage" data-stage="2" style="--accent:var(--sun)">
+            <span class="stage__name">The Bamboo Shed</span>
+            <span class="stage__desc">The Listening Room: vinyl sessions, listening sets and quiet late-night music.</span>
+          </button></li>
+          <li><button class="stage" data-stage="3" style="--accent:var(--coral)">
+            <span class="stage__name">The Riverside</span>
+            <span class="stage__desc">Sundowner sessions as the sun goes down.</span>
+          </button></li>
+        </ul>
+        <p class="stages__note">The whole property becomes the festival. Line-up to be announced in phases.</p>
       </div>
     </section>
 
-    <!-- ============ JOIN: channels + waitlist ============ -->
-    <div class="wave-wrap on-river" aria-hidden="true"><svg class="wave wave--ink" viewBox="0 0 1440 90" preserveAspectRatio="none"><path fill="currentColor" d="M0 90V45C160 5 320 5 480 40s320 40 480 5 320-40 480 0v45z"/></svg></div>
-    <section class="block block--ink" id="join" aria-labelledby="join-h">
-      <div class="wrap join">
-        <div>
-          <p class="kicker">Join any of our channels</p>
-          <h2 class="display" id="join-h">And get the<br>latest updates</h2>
-          <p class="lead">Places are deliberately limited. Hear first about the line-up, stays and tickets.</p>
-          <div class="channels">
-            <a class="btn btn--cream channel" href="#" aria-disabled="true" title="Link coming soon">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3.5 20.5l1.3-4.2A8.5 8.5 0 1 1 8 19.6z"/><path d="M9 8.5c0 3.6 2.9 6.5 6.5 6.5l1-1.6-2-1-1 1a5 5 0 0 1-3-3l1-1-1-2z" stroke-linejoin="round"/></svg>
-              WhatsApp Channel
-            </a>
-            <a class="btn btn--cream channel" href="#" aria-disabled="true" title="Link coming soon">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg>
-              Instagram
-            </a>
-          </div>
-          <p class="small" style="margin-top:14px">Channel links coming soon.</p>
+    <!-- ============ 05 BEYOND ============ -->
+    <section class="beyond section--cream">
+      <div class="wrap">
+        <p class="eyebrow">04 — Beyond the stages</p>
+        <h2 class="display reveal">Beyond the stages.</h2>
+        <p class="lead reveal">Further spaces hold food, movement and community.</p>
+        <div class="cards">
+          <article class="card reveal">
+            <figure><img src="assets/img/river-sunset.jpg" alt="Evening light over a rocky riverbed and forested hills" loading="lazy"></figure>
+            <p class="eyebrow">Sunset by the water</p>
+            <h3>The River</h3>
+            <p>Evening light over the Rangeet, where the day slows down.</p>
+          </article>
+          <article class="card reveal">
+            <figure><img src="assets/img/pool-aerial.jpg" alt="Aerial view of a curved blue pool among palms and yellow umbrellas" loading="lazy"></figure>
+            <p class="eyebrow">Social ground</p>
+            <h3>The Pool</h3>
+            <p>Food, coffee, conversation and market stalls.</p>
+          </article>
+          <article class="card reveal">
+            <figure><img src="assets/img/riverside-yoga.jpg" alt="A small yoga class on colourful mats on a sandy riverbank" loading="lazy"></figure>
+            <p class="eyebrow">Sundowner sessions</p>
+            <h3>The Riverside</h3>
+            <p>Electronic music and deeper sounds as the sun goes down.</p>
+          </article>
         </div>
-        <form class="form" data-waitlist novalidate>
-          <div class="form__fields">
-            <h3>Join the waitlist</h3>
+      </div>
+    </section>
+
+    <!-- ============ 06 FOLLOW THE SOUND ============ -->
+    <section class="flow" id="flow" data-flow>
+      <div class="flow__sticky">
+        <div class="wrap">
+          <p class="eyebrow">05 — How the music flows</p>
+          <h2 class="display">Follow<br>the sound.</h2>
+          <p class="flow__intro">One programme at a time across the four stages, with no overlapping sound. The audience moves together through the spaces as the day develops.</p>
+        </div>
+        <div class="flow__sky" aria-hidden="true">
+          <svg viewBox="0 0 1000 300" preserveAspectRatio="none">
+            <path id="arc" d="M 40 290 Q 500 -120 960 290" fill="none" stroke="currentColor" stroke-width="1.5" stroke-dasharray="4 8"/>
+          </svg>
+          <div class="flow__sun" data-sun></div>
+        </div>
+        <ol class="flow__steps wrap">
+          <li data-step><span class="eyebrow">Afternoon</span><b>Live music at the Amphitheatre</b></li>
+          <li data-step><span class="eyebrow">Around sunset</span><b>Riverside sundowner sessions</b></li>
+          <li data-step><span class="eyebrow">Evening</span><b>Dinner and reset</b></li>
+          <li data-step><span class="eyebrow">Late</span><b>Qila Dub Stage &amp; the Bamboo Shed</b></li>
+          <li data-step><span class="eyebrow">11:30 PM</span><b>Music ends. Stars take over.</b></li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ============ 07 FOUR DAYS ============ -->
+    <section class="days section--cream" id="days">
+      <div class="wrap">
+        <p class="eyebrow">06 — The four-day programme</p>
+        <h2 class="display reveal">Four days,<br>four moods.</h2>
+
+        <div class="tabs" role="tablist" aria-label="Festival days">
+          <button role="tab" id="t1" aria-controls="d1" aria-selected="true"><small>Fri 26 Feb</small>01</button>
+          <button role="tab" id="t2" aria-controls="d2" aria-selected="false" tabindex="-1"><small>Sat 27 Feb</small>02</button>
+          <button role="tab" id="t3" aria-controls="d3" aria-selected="false" tabindex="-1"><small>Sun 28 Feb</small>03</button>
+          <button role="tab" id="t4" aria-controls="d4" aria-selected="false" tabindex="-1"><small>Mon 1 Mar</small>04</button>
+        </div>
+
+        <div class="day" role="tabpanel" id="d1" aria-labelledby="t1">
+          <div class="day__title"><h3>Doors<br>open.</h3><p>Arrival and opening</p></div>
+          <ul class="day__list">
+            <li><span>Midday</span>Arrivals, check-in and settling in by the river</li>
+            <li><span>Late afternoon</span>Welcome tea and introductions</li>
+            <li><span>Sunset</span>First live sets at the Amphitheatre</li>
+            <li><span>Night</span>Dinner, then late listening in the Bamboo Shed</li>
+          </ul>
+        </div>
+        <div class="day" role="tabpanel" id="d2" aria-labelledby="t2" hidden>
+          <div class="day__title"><h3>Out<br>exploring.</h3><p>Culture, exploration and music</p></div>
+          <ul class="day__list">
+            <li><span>Morning</span>Optional yoga and movement</li>
+            <li><span>Late morning</span>Flow arts workshops: dapostar, juggling, poi</li>
+            <li><span>Afternoon</span>Vinyl in the Listening Room · live music at the Amphitheatre</li>
+            <li><span>Sundown</span>Riverside sundowner with fire performers</li>
+            <li><span>Night</span>Dub and reggae on the Qila sound system</li>
+          </ul>
+        </div>
+        <div class="day" role="tabpanel" id="d3" aria-labelledby="t3" hidden>
+          <div class="day__title"><h3>Rocks &amp;<br>riverside.</h3><p>Adventure, community and closing</p></div>
+          <ul class="day__list">
+            <li><span>Morning</span>Yoga and recovery · Rock Garden excursion or Qigong</li>
+            <li><span>Midday</span>Communal poolside lunch</li>
+            <li><span>Afternoon</span>Qila Dub Stage · Listening Room session</li>
+            <li><span>Sundown</span>Riverside sundowner</li>
+            <li><span>Closing night</span>Amphitheatre, then the Qila sound system till late</li>
+          </ul>
+        </div>
+        <div class="day" role="tabpanel" id="d4" aria-labelledby="t4" hidden>
+          <div class="day__title"><h3>Slow<br>goodbyes.</h3><p>Slow departure</p></div>
+          <ul class="day__list">
+            <li><span>Morning</span>Breakfast, optional yoga or a morning walk</li>
+            <li><span>Late morning</span>Tea, records and market</li>
+            <li><span>Midday</span>Farewell gathering, then departures</li>
+          </ul>
+        </div>
+        <p class="fineprint">Programme is indicative and will be confirmed with the line-up announcement.</p>
+      </div>
+    </section>
+
+    <!-- ============ 08 LIFE BEFORE SUNDOWN ============ -->
+    <section class="split split--ink split--rev">
+      <div class="split__text">
+        <p class="eyebrow">07 — Culture &amp; daytime</p>
+        <h2 class="display reveal">Life before<br>sundown.</h2>
+        <p class="lead reveal">FAR OUT is not only about the night. Days are relaxed and optional, with plenty of space to simply enjoy the retreat.</p>
+        <ol class="numlist">
+          <li class="reveal">Yoga, Qigong and breathwork</li>
+          <li class="reveal">Nature walks</li>
+          <li class="reveal">Local food experiences</li>
+          <li class="reveal">Vinyl and music listening sessions</li>
+          <li class="reveal">Flow arts and small creative workshops</li>
+          <li class="reveal">Record and zine culture</li>
+          <li class="reveal">Informal community conversations</li>
+        </ol>
+      </div>
+      <figure class="split__media split__media--duo">
+        <img src="assets/img/trail.jpg" alt="A hiker on a grassy hillside trail" loading="lazy">
+        <img src="assets/img/beach-yoga.jpg" alt="Yoga on a sandy riverbank in hazy morning sun" loading="lazy">
+      </figure>
+    </section>
+
+    <!-- ============ 09 FIRE & VINYL ============ -->
+    <section class="fire">
+      <figure class="fire__img"><img src="assets/img/fire.jpg" alt="A fire performer spinning poi in glowing loops" loading="lazy"></figure>
+      <div class="fire__text">
+        <p class="eyebrow">08 — Special experiences</p>
+        <h2 class="display display--lg reveal">Fire &amp;<br>vinyl.</h2>
+        <div class="fire__cols">
+          <div class="reveal">
+            <p class="eyebrow c-sun">Fire performance</p>
+            <p>Fire performers join a riverside set on Saturday evening, subject to safety arrangements and site permissions.</p>
+          </div>
+          <div class="reveal">
+            <p class="eyebrow c-sun">The Listening Room</p>
+            <p>The Bamboo Shed hosts records and sounds outside the main stages: late-night selectors and slow afternoon vinyl sessions.</p>
+          </div>
+        </div>
+        <figure class="fire__vinyl reveal"><img src="assets/img/vinyl.jpg" alt="A wall of vinyl record sleeves on shelves" loading="lazy"></figure>
+      </div>
+    </section>
+
+    <!-- ============ 10 ROCKS ============ -->
+    <section class="split split--coral">
+      <div class="split__text">
+        <p class="eyebrow eyebrow--ink">09 — Adventure at Rock Garden</p>
+        <h2 class="display reveal">A day on<br>the rocks.</h2>
+        <p class="lead reveal">An optional half-day outing to Zoom Rock Garden for those who want to explore beyond the retreat.</p>
+        <ol class="numlist numlist--ink">
+          <li class="reveal">Rock climbing and bouldering</li>
+          <li class="reveal">Orienteering and nature walks</li>
+          <li class="reveal">Slacklining and outdoor team activities</li>
+        </ol>
+        <p class="boxnote reveal">Limited places. Details will be shared with the waitlist first.</p>
+      </div>
+      <figure class="split__media"><img src="assets/img/climber.jpg" alt="A smiling climber in a blue helmet on a granite slab" loading="lazy"></figure>
+    </section>
+
+    <!-- ============ 11 GALLERY ============ -->
+    <section class="mood" aria-labelledby="mood-h">
+      <div class="wrap mood__head">
+        <div>
+          <p class="eyebrow">10 — Mood</p>
+          <h2 class="display" id="mood-h">A little<br>further out.</h2>
+        </div>
+        <p class="mood__hint" aria-hidden="true">Drag <span>⟷</span></p>
+      </div>
+      <div class="strip" tabindex="0" aria-label="Photo gallery, scroll horizontally" data-strip>
+        <figure class="tall"><img src="assets/img/campfire.jpg" alt="People gathered around a campfire under trees at night" loading="lazy"></figure>
+        <figure class="wide"><img src="assets/img/pool-aerial.jpg" alt="Aerial view of the retreat pool" loading="lazy"></figure>
+        <figure class="tall"><img src="assets/img/sunset-silhouette.jpg" alt="Two people silhouetted in yoga poses against an orange sunset" loading="lazy"></figure>
+        <figure class="wide"><img src="assets/img/poolside-dining.jpg" alt="Tables set beside the pool under trees" loading="lazy"></figure>
+        <figure class="tall"><img src="assets/img/rangeet-river.jpg" alt="Boulders in the clear green Rangeet river" loading="lazy"></figure>
+        <figure class="tall"><img src="assets/img/bamboo-stage.jpg" alt="A woven bamboo stage glowing green at night" loading="lazy"></figure>
+        <figure class="wide"><img src="assets/img/riverside-yoga.jpg" alt="Yoga on the riverbank" loading="lazy"></figure>
+        <figure class="tall"><img src="assets/img/drums.jpg" alt="Hands on djembe drums, black and white" loading="lazy"></figure>
+      </div>
+    </section>
+
+    <!-- ============ 12 VENUE ============ -->
+    <section class="split split--ink venue" id="venue">
+      <div class="split__text">
+        <p class="eyebrow">11 — The place</p>
+        <h2 class="display reveal">On the banks<br>of the Rangeet.</h2>
+        <p class="lead reveal"><em>Simala Retreat: a riverfront setting on the Rangeet, at the foot of the West Sikkim hills.</em></p>
+        <ul class="chips reveal" role="list">
+          <li><b>95 km</b> from Bagdogra Airport</li>
+          <li><b>3 km</b> from Jorethang</li>
+          <li><b>2 hrs</b> from Darjeeling &amp; Pelling</li>
+        </ul>
+        <h3 class="h3 reveal">Where to stay</h3>
+        <div class="staylinks reveal">
+          <a href="travel.html#stay-simla-house" class="staylink">
+            <img src="assets/img/poolside-dining.jpg" alt="" loading="lazy">
+            <span><small>Primary stay</small>Main Simla House<em>Riverside rooms on the festival grounds →</em></span>
+          </a>
+          <a href="travel.html#stay-crashpad" class="staylink">
+            <img src="assets/img/campfire.jpg" alt="" loading="lazy">
+            <span><small>Camping &amp; outdoors</small>The Crashpad<em>Tents, a fire circle and open sky →</em></span>
+          </a>
+        </div>
+        <a href="travel.html" class="btn btn--sun reveal" style="align-self:flex-start;margin-top:28px">Plan your trip <span aria-hidden="true">→</span></a>
+      </div>
+      <figure class="split__media"><img src="assets/img/rangeet-river.jpg" alt="The Rangeet river with boulders, with the retreat among trees on the far bank" loading="lazy"></figure>
+    </section>
+
+    <!-- ============ 13 LONG GAME ============ -->
+    <section class="long section--cream">
+      <div class="wrap">
+        <p class="eyebrow">12 — Looking beyond 2027</p>
+        <h2 class="display reveal">The long game.</h2>
+        <p class="lead reveal">An annual gathering that grows through community, music and meaningful partnerships.</p>
+        <div class="long__grid">
+          <article class="year year--sun reveal"><h3>2027</h3><p class="eyebrow eyebrow--ink">The first edition</p><p>Establish the identity, build the community and deliver a strong first experience.</p></article>
+          <article class="year year--coral reveal"><h3>2028</h3><p class="eyebrow eyebrow--ink">Build the network</p><p>More regional artists, collaborations with independent music collectives.</p></article>
+          <article class="year year--ink reveal"><h3>2029+</h3><p class="eyebrow c-sun">A destination</p><p>A recognised annual gathering for independent music, outdoor culture and creative exchange in the Eastern Himalayas.</p></article>
+        </div>
+        <p class="long__note reveal">The intention is to grow thoughtfully, keeping the intimacy that makes the gathering special.</p>
+      </div>
+    </section>
+
+    <!-- ============ 14 WAITLIST ============ -->
+    <section class="waitlist" id="waitlist">
+      <div class="wrap waitlist__inner">
+        <div class="waitlist__copy">
+          <h2 class="display display--lg reveal">See you<br>far out.</h2>
+          <p class="eyebrow c-sun">Music, Nature, Community</p>
+          <p class="highlight reveal">Four days. Different sounds. New connections. A little further out.</p>
+          <p class="waitlist__sub">Places are deliberately limited. Join the waitlist to hear first about the line-up, stays and tickets.</p>
+        </div>
+
+        <form class="form" id="form" novalidate>
+          <div class="form__body">
             <div class="field">
-              <label for="w-name">First name</label>
-              <input id="w-name" name="name" type="text" autocomplete="given-name" required>
-              <p class="field__err">Tell us what to call you.</p>
+              <label for="f-name">First name</label>
+              <input id="f-name" name="name" type="text" autocomplete="given-name" required placeholder="Your name">
+              <p class="field__err" id="e-name">Tell us what to call you.</p>
             </div>
             <div class="field">
-              <label for="w-email">Email</label>
-              <input id="w-email" name="email" type="email" autocomplete="email" required>
-              <p class="field__err">That email doesn't look quite right.</p>
+              <label for="f-email">Email</label>
+              <input id="f-email" name="email" type="email" autocomplete="email" required placeholder="you@example.com" aria-describedby="e-email">
+              <p class="field__err" id="e-email">That email doesn't look quite right.</p>
             </div>
-            <button class="btn btn--coral" type="submit">Count me in ✺</button>
-            <p class="small" style="text-align:center;margin:14px 0 0">No spam. A few important emails before February.</p>
+            <div class="field">
+              <label for="f-from">Travelling from</label>
+              <select id="f-from" name="from">
+                <option value="">Choose a region (optional)</option>
+                <option>Sikkim</option>
+                <option>Darjeeling, Kalimpong &amp; Siliguri</option>
+                <option>Northeast India</option>
+                <option>Kolkata</option>
+                <option>Elsewhere in India</option>
+                <option>Outside India</option>
+              </select>
+            </div>
+            <fieldset class="field">
+              <legend>I'm most excited about <span>(optional)</span></legend>
+              <div class="pills">
+                <label><input type="checkbox" name="interest" value="music"><span>Music</span></label>
+                <label><input type="checkbox" name="interest" value="outdoors"><span>The outdoors</span></label>
+                <label><input type="checkbox" name="interest" value="wellness"><span>Yoga &amp; wellness</span></label>
+                <label><input type="checkbox" name="interest" value="vinyl"><span>Records &amp; vinyl</span></label>
+                <label><input type="checkbox" name="interest" value="market"><span>Selling at the market</span></label>
+                <label><input type="checkbox" name="interest" value="partner"><span>Partnering</span></label>
+              </div>
+            </fieldset>
+            <button class="btn btn--sun btn--block" type="submit">Join the waitlist <span aria-hidden="true">✺</span></button>
+            <p class="fineprint">No spam. Just the important bits, a few times before February.</p>
           </div>
           <div class="form__done" hidden tabindex="-1">
-            <span class="star" aria-hidden="true">✺</span>
-            <h3>You're on the list, <span data-name></span>.</h3>
-            <p>We'll be in touch as the line-up, stays and tickets are confirmed.</p>
+            <span class="burst" aria-hidden="true">✺</span>
+            <h3>You're on the list<span data-name></span>.</h3>
+            <p>We'll be in touch as the line-up, stays and tickets are confirmed. Until then, keep February free.</p>
           </div>
         </form>
       </div>
@@ -242,22 +459,37 @@
 
   <!-- ============ FOOTER ============ -->
   <footer class="footer">
-    <div class="wrap">
-      <div class="footer__grid">
-        <div>
-          <p class="footer__logo"><b>FAR</b> OUT<br>2027</p>
-          <p>26 February – 1 March 2027<br>Simala Retreat · Baiguney · West Sikkim</p>
-        </div>
-        <div><h3>Festival</h3><ul><li><a href="index.html#stages">Stages</a></li><li><a href="index.html#days">The Days</a></li><li><a href="index.html#about">About</a></li></ul></div>
-        <div><h3>Travel</h3><ul><li><a href="travel.html#getting-there">Getting there</a></li><li><a href="travel.html#stays">Where to stay</a></li><li><a href="travel.html#good-to-know">Good to know</a></li></ul></div>
-        <div><h3>Join</h3><ul><li><a href="index.html#join">Waitlist</a></li><li><a href="#" aria-disabled="true">Instagram</a></li><li><a href="#" aria-disabled="true">WhatsApp</a></li></ul></div>
+    <div class="marquee marquee--ink" aria-hidden="true">
+      <div class="marquee__track">
+        <span>SEE YOU FAR OUT ✺ SEE YOU FAR OUT ✺ SEE YOU FAR OUT ✺&nbsp;</span>
+        <span>SEE YOU FAR OUT ✺ SEE YOU FAR OUT ✺ SEE YOU FAR OUT ✺&nbsp;</span>
       </div>
-      <div class="footer__base"><span>© 2027 FAR OUT. An independent gathering in the Eastern Himalayas.</span><span>Prototype 2 · images are numbered placeholders</span></div>
     </div>
+    <div class="wrap footer__grid">
+      <div>
+        <p class="footer__logo"><span class="c-coral">FAR</span> OUT <span class="c-sun">2027</span></p>
+        <p>26 February – 1 March 2027<br>Simala Retreat · Baiguney · West Sikkim</p>
+      </div>
+      <div>
+        <p class="eyebrow">Get involved</p>
+        <ul class="footer__links" role="list">
+          <li><a href="#waitlist">Join the waitlist</a></li>
+          <li><a href="travel.html">Travel &amp; Stays</a></li>
+          <li><a href="mailto:hello@example.com?subject=FAR%20OUT%20partnerships">Partner with us</a></li>
+          <li><a href="mailto:hello@example.com?subject=FAR%20OUT%20market">Market stalls</a></li>
+        </ul>
+      </div>
+      <div>
+        <p class="eyebrow">Follow</p>
+        <ul class="footer__links" role="list">
+          <li><a href="#" aria-disabled="true">Instagram</a></li>
+          <li><a href="#top">Back to top ↑</a></li>
+        </ul>
+      </div>
+    </div>
+    <p class="wrap footer__base">© 2027 FAR OUT. An independent gathering in the Eastern Himalayas.</p>
   </footer>
 
-  <script src="js/nav.js" defer></script>
-  <script src="js/carousel.js" defer></script>
-  <script src="js/ui.js" defer></script>
+  <script src="js/site.js" defer></script>
 </body>
 </html>
